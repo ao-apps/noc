@@ -37,7 +37,7 @@ along with noc.  If not, see <https://www.gnu.org/licenses/>.
     shortTitle="Changelog"
     tocLevels="1"
     datePublished="2020-04-11T00:43:24-05:00"
-    dateModified="2026-11-27T12:39:54Z"
+    dateModified="2026-12-25T13:27:09Z"
   >
     <c:set var="latestRelease" value="1.4.2" />
     <c:if test="${
@@ -63,6 +63,23 @@ along with noc.  If not, see <https://www.gnu.org/licenses/>.
           <li>Removed support for <ao:a rel="nofollow" href="https://docs.oracle.com/cd/E19078-01/mysql/mysql-refman-5.1/">MySQL 5.1</ao:a>.</li>
           <li>Complete SSL handshake when using default no-op <code>checkPort</code> with SSL enabled.</li>
           <li>Updated to PostgreSQL JDBC 42.7.15.</li>
+          <li>
+            <p>
+              Now publishing release artifacts to <ao:a href="https://aorepo.org/">AORepo.org</ao:a> instead of
+              <ao:a href="https://central.sonatype.com/">Maven Central</ao:a>.  Per recently updated
+              <ao:a href="https://central.sonatype.org/publish/maven-central-publishing-limits/#what-changed">Maven Central Publishing Limits</ao:a>,
+              open-source components of a commercial nature require Maven Central Publisher Pro.
+            </p>
+            <p>
+              Our <ao:a href="https://aoindustries.com/aoserv/AOServIndex.ao">AOServ Platform</ao:a> is 100% open-source
+              and will remain so.  We do not merely publish connectors into a proprietary system.  The entire platform
+              is open-source.
+            </p>
+            <p>
+              We disagree with treating open-source artifacts as commercial publishing solely because they
+              support a commercial business, particularly when the platform they support is itself entirely open-source.
+            </p>
+          </li>
         </ul>
       </changelog:release>
     </c:if>
